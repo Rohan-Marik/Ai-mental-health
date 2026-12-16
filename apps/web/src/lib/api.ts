@@ -10,6 +10,37 @@ import type {
   UserProfile,
 } from '@mindwell/contracts';
 
+export interface CmsGovernanceSummary {
+  total_resources: number;
+  published_resources: number;
+  in_review_resources: number;
+  draft_or_expired_resources: number;
+  total_timers: number;
+  published_timers: number;
+  stale_helplines_count: number;
+  verification_sla_days: number;
+  policy_version: string;
+  last_updated_at: string;
+}
+
+export interface CmsAuditLogEntry {
+  audit_id: string;
+  actor_id: string;
+  action: string;
+  target_id: string;
+  details: string;
+  created_at: string;
+}
+
+export interface CmsOverviewResponse {
+  resources: ResourceItem[];
+  timer_presets: ExerciseTimerPreset[];
+  helplines: HelplineRecord[];
+  audit_logs: CmsAuditLogEntry[];
+  safety_events_count: number;
+  governance_summary?: CmsGovernanceSummary;
+}
+
 export const API_BASE =
   process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
 
@@ -240,24 +271,20 @@ export const api = {
       body: JSON.stringify(payload),
     }),
 
+  getCmsOverview: () =>
+    apiFetch<CmsOverviewResponse>('/api/v1/cms/overview'),
+
   getAdminOverview: () =>
-    apiFetch<{
-      resources: ResourceItem[];
-      timer_presets: ExerciseTimerPreset[];
-      helplines: HelplineRecord[];
-      audit_logs: Array<{
-        audit_id: string;
-        actor_id: string;
-        action: string;
-        target_id: string;
-        details: string;
-        created_at: string;
-      }>;
-      safety_events_count: number;
-    }>('/api/v1/admin/overview'),
+    apiFetch<CmsOverviewResponse>('/api/v1/admin/overview'),
 
   reviewResource: (id: string, status: string) =>
     apiFetch(`/api/v1/admin/resources/${id}/review`, {
+      method: 'POST',
+      body: JSON.stringify({ status }),
+    }),
+
+  reviewTimerPreset: (id: string, status: string) =>
+    apiFetch(`/api/v1/admin/timers/${id}/review`, {
       method: 'POST',
       body: JSON.stringify({ status }),
     }),

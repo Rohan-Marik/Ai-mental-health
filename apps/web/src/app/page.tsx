@@ -29,6 +29,9 @@ export default function LandingPage() {
               <Link href="/help-now" className="btn btn-secondary">
                 Help Now Directory (No Login)
               </Link>
+              <Link href="/admin" className="btn btn-secondary">
+                Clinical CMS Portal
+              </Link>
             </div>
           </div>
 

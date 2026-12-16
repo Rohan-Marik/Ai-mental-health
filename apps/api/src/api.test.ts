@@ -163,6 +163,65 @@ test('MindWell API v1.2 end-to-end flow', async () => {
     assert.equal(delRes.status, 200);
     const delJson = (await delRes.json()) as { status: string };
     assert.equal(delJson.status, 'erased');
+
+    // 8. Public CMS overview always returns helplines, resources, timer presets, and governance summary
+    const cmsRes = await fetch(`${baseUrl}/api/v1/cms/overview`);
+    assert.equal(cmsRes.status, 200);
+    const cmsJson = (await cmsRes.json()) as {
+      resources: unknown[];
+      timer_presets: unknown[];
+      helplines: unknown[];
+      audit_logs: unknown[];
+      governance_summary: { total_resources: number; total_timers: number; verification_sla_days: number };
+    };
+    assert.ok(cmsJson.resources.length > 0);
+    assert.ok(cmsJson.timer_presets.length > 0);
+    assert.ok(cmsJson.helplines.length >= 3);
+    assert.ok(cmsJson.audit_logs.length > 0);
+    assert.equal(cmsJson.governance_summary.verification_sla_days, 30);
+
+    // 9. Clinical Reviewer OTP sign-in unlocks admin governance actions
+    const otpReq = await fetch(`${baseUrl}/api/v1/auth/otp/request`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: 'kavita@mindwell.in',
+        is_adult_confirmed: true,
+        birth_year: 1990,
+      }),
+    });
+    assert.equal(otpReq.status, 200);
+
+    const otpVerify = await fetch(`${baseUrl}/api/v1/auth/otp/verify`, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify({
+        email: 'kavita@mindwell.in',
+        otp: '123456',
+        is_adult_confirmed: true,
+        locale: 'en',
+        consents: {
+          essential_service: true,
+          ai_reflection: true,
+          push_reminders: false,
+          privacy_safe_telemetry: false,
+        },
+      }),
+    });
+    assert.equal(otpVerify.status, 200);
+    const reviewerAuth = (await otpVerify.json()) as { access_token: string; user: { role: string } };
+    assert.equal(reviewerAuth.user.role, 'reviewer');
+
+    const adminRes = await fetch(`${baseUrl}/api/v1/admin/overview`, {
+      headers: { Authorization: `Bearer ${reviewerAuth.access_token}` },
+    });
+    assert.equal(adminRes.status, 200);
+
+    const verifyHelplineRes = await fetch(`${baseUrl}/api/v1/admin/helplines/in_tele_manas/verify`, {
+      method: 'POST',
+      headers: { Authorization: `Bearer ${reviewerAuth.access_token}` },
+    });
+    assert.equal(verifyHelplineRes.status, 200);
   } finally {
     server.close();
   }

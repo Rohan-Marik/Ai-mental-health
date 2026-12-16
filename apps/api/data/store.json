@@ -424,6 +424,67 @@
           "withdrawn_at": null
         }
       ]
+    },
+    "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47": {
+      "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+      "age": 20,
+      "gender": "man",
+      "created_at": "2026-12-16T14:15:09.837Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "455ce46f-de04-40ac-a8eb-e5f4ffa86110",
+          "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-16T14:15:09.837Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "3d6b5a61-773c-4b01-a409-8651f92a2c06",
+          "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T14:15:09.837Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "4762a5aa-601a-4737-93ee-8fb1435ed513",
+          "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T14:15:09.837Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "92ab27e3-c949-443c-9680-ccf8d1feaede",
+          "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T14:15:09.837Z",
+          "withdrawn_at": null
+        }
+      ]
     }
   },
   "emailToUserId": {
@@ -681,6 +742,42 @@
       "notice_version": "v1.2-2026-12-14",
       "granted": false,
       "granted_at": "2026-12-15T16:20:19.471Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "455ce46f-de04-40ac-a8eb-e5f4ffa86110",
+      "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-16T14:15:09.837Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "3d6b5a61-773c-4b01-a409-8651f92a2c06",
+      "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T14:15:09.837Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "4762a5aa-601a-4737-93ee-8fb1435ed513",
+      "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T14:15:09.837Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "92ab27e3-c949-443c-9680-ccf8d1feaede",
+      "user_id": "3cd7c61c-3d96-4f86-b6ce-1ffd17c13d47",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T14:15:09.837Z",
       "withdrawn_at": null
     }
   ],
