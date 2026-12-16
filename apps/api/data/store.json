@@ -1,0 +1,1826 @@
+{
+  "users": {
+    "ce59d494-a4ab-425a-952b-0e4acbe3dad5": {
+      "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+      "email_masked": "ta***@gmail.com",
+      "created_at": "2026-12-14T14:51:43.097Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "4ff1cd77-2c47-4dad-8189-b9d4838df5af",
+          "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:51:43.097Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "a2229072-47c0-44e8-b230-3060bfe0998c",
+          "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:51:43.097Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "753b46fd-6625-4b7e-89c5-b81911512f08",
+          "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:51:43.097Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "605fd7d8-cd6e-4ce3-b3c2-349ec31c7e78",
+          "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:51:43.097Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "48b9fd3f-903b-45fc-9631-78e3568ee22d": {
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "email_masked": "ta***@gmail.com",
+      "created_at": "2026-12-14T14:54:34.529Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "fc9ace36-ed78-449b-ac2e-ccb5aedff831",
+          "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:54:34.529Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "462498f0-9d8e-4443-a192-8349af3b9f4f",
+          "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:54:34.529Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "c4efe7a1-d1c3-4464-a074-05e5e0d9400b",
+          "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:54:34.529Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "6cdfafb2-f1ef-429b-80c8-1218f60907a0",
+          "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T14:54:34.529Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "2d6fed48-fc13-47c7-a609-b7f13becb7d9": {
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "age": 24,
+      "gender": "man",
+      "created_at": "2026-12-14T15:47:48.463Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "db8189c4-3d07-44c7-bc94-b4502476d3bc",
+          "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T15:47:48.463Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "d75ca9a7-4778-403e-bc8e-589122527586",
+          "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:47:48.463Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "e474d69c-8ecf-458e-87ed-2a7e7cfe7189",
+          "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:47:48.463Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "dcaa5670-4416-4984-b21e-1f97faa6e904",
+          "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:47:48.463Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8": {
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "age": 24,
+      "gender": "prefer_not_to_say",
+      "created_at": "2026-12-14T15:51:32.889Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "cc0b6b40-f780-478c-9de1-44fec4d1a176",
+          "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T15:51:32.889Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "0c3c5020-2d0a-4067-b86a-9537586e839a",
+          "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:51:32.889Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "03580445-5b0b-4448-92d1-e2c59d3f4bd2",
+          "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:51:32.889Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "d778ce1f-0683-4838-ad9b-32b7117488bc",
+          "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:51:32.889Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "bc3aaac9-637f-4399-8664-6fb889ad487b": {
+      "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+      "age": 24,
+      "gender": "man",
+      "created_at": "2026-12-14T15:58:19.143Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "8cdd7138-1ed5-4b02-a37e-618357c87c28",
+          "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T15:58:19.143Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "d07e7009-8f46-485c-a76c-0c359f0b78e1",
+          "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:58:19.143Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "1f909952-01e9-47ab-8c7a-d26c5156b922",
+          "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:58:19.143Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "d414f3d6-ee88-4fa4-a206-7f71df616a14",
+          "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T15:58:19.143Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "5a97ded4-adeb-4d7f-a566-8a5d88faee96": {
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "age": 24,
+      "gender": "man",
+      "created_at": "2026-12-14T16:40:06.009Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "bea4b012-c700-4002-ae96-7e55fb371c38",
+          "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-14T16:40:06.009Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "a161e1a7-9d3d-4c89-913b-b71c7e145d3e",
+          "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T16:40:06.009Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "44236377-e27a-4c60-a937-51261cd7eb6e",
+          "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T16:40:06.009Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "71a66861-a7e6-4be1-820f-1aeeba87ab73",
+          "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-14T16:40:06.009Z",
+          "withdrawn_at": null
+        }
+      ]
+    },
+    "4ffc5a9f-b3df-4696-8d75-704ce8403819": {
+      "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+      "age": 24,
+      "gender": "prefer_not_to_say",
+      "created_at": "2026-12-15T16:20:19.471Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "faa7ef8e-f68b-4fc1-a6f0-d0beae0de001",
+          "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-15T16:20:19.471Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "430550be-3a4b-4ce9-b2f8-1442f6bdd908",
+          "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-15T16:20:19.471Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "369622c4-4394-470d-a44a-1bf1f217bf2b",
+          "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-15T16:20:19.471Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "40b428f5-37ec-45d8-affb-a731b7cf2435",
+          "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-15T16:20:19.471Z",
+          "withdrawn_at": null
+        }
+      ]
+    }
+  },
+  "emailToUserId": {
+    "talk2rohanmarik@gmail.com": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+    "talkto@gmail.com": "48b9fd3f-903b-45fc-9631-78e3568ee22d"
+  },
+  "consents": [
+    {
+      "consent_id": "4ff1cd77-2c47-4dad-8189-b9d4838df5af",
+      "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:51:43.097Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "a2229072-47c0-44e8-b230-3060bfe0998c",
+      "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:51:43.097Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "753b46fd-6625-4b7e-89c5-b81911512f08",
+      "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:51:43.097Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "605fd7d8-cd6e-4ce3-b3c2-349ec31c7e78",
+      "user_id": "ce59d494-a4ab-425a-952b-0e4acbe3dad5",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:51:43.097Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "fc9ace36-ed78-449b-ac2e-ccb5aedff831",
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:54:34.529Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "462498f0-9d8e-4443-a192-8349af3b9f4f",
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:54:34.529Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "c4efe7a1-d1c3-4464-a074-05e5e0d9400b",
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:54:34.529Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "6cdfafb2-f1ef-429b-80c8-1218f60907a0",
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T14:54:34.529Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "db8189c4-3d07-44c7-bc94-b4502476d3bc",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T15:47:48.463Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "d75ca9a7-4778-403e-bc8e-589122527586",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:47:48.463Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "e474d69c-8ecf-458e-87ed-2a7e7cfe7189",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:47:48.463Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "dcaa5670-4416-4984-b21e-1f97faa6e904",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:47:48.463Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "cc0b6b40-f780-478c-9de1-44fec4d1a176",
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T15:51:32.889Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "0c3c5020-2d0a-4067-b86a-9537586e839a",
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:51:32.889Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "03580445-5b0b-4448-92d1-e2c59d3f4bd2",
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:51:32.889Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "d778ce1f-0683-4838-ad9b-32b7117488bc",
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:51:32.889Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "8cdd7138-1ed5-4b02-a37e-618357c87c28",
+      "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T15:58:19.143Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "d07e7009-8f46-485c-a76c-0c359f0b78e1",
+      "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:58:19.143Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "1f909952-01e9-47ab-8c7a-d26c5156b922",
+      "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:58:19.143Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "d414f3d6-ee88-4fa4-a206-7f71df616a14",
+      "user_id": "bc3aaac9-637f-4399-8664-6fb889ad487b",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T15:58:19.143Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "bea4b012-c700-4002-ae96-7e55fb371c38",
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-14T16:40:06.009Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "a161e1a7-9d3d-4c89-913b-b71c7e145d3e",
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T16:40:06.009Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "44236377-e27a-4c60-a937-51261cd7eb6e",
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T16:40:06.009Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "71a66861-a7e6-4be1-820f-1aeeba87ab73",
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-14T16:40:06.009Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "faa7ef8e-f68b-4fc1-a6f0-d0beae0de001",
+      "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-15T16:20:19.471Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "430550be-3a4b-4ce9-b2f8-1442f6bdd908",
+      "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-15T16:20:19.471Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "369622c4-4394-470d-a44a-1bf1f217bf2b",
+      "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-15T16:20:19.471Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "40b428f5-37ec-45d8-affb-a731b7cf2435",
+      "user_id": "4ffc5a9f-b3df-4696-8d75-704ce8403819",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-15T16:20:19.471Z",
+      "withdrawn_at": null
+    }
+  ],
+  "checkins": [
+    {
+      "checkin_id": "c76b5437-8fef-4e1c-b5c4-b3af3289ba01",
+      "user_id": "48b9fd3f-903b-45fc-9631-78e3568ee22d",
+      "created_at": "2026-12-14T14:54:49.037Z",
+      "mood_value": 3,
+      "stress_value": 3,
+      "energy_value": 3,
+      "sleep_value": 3,
+      "tags": [
+        "study"
+      ],
+      "timezone": "Asia/Calcutta",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      },
+      "encrypted_note": null
+    },
+    {
+      "checkin_id": "45be3e0f-4d94-48f6-9def-409f3cd39392",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "created_at": "2026-12-14T15:48:43.968Z",
+      "mood_value": 3,
+      "stress_value": 3,
+      "energy_value": 3,
+      "sleep_value": 3,
+      "tags": [
+        "workload"
+      ],
+      "timezone": "Asia/Calcutta",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      },
+      "encrypted_note": null
+    },
+    {
+      "checkin_id": "094bcaa1-7564-4f19-b61b-93cb68c1300d",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "created_at": "2026-12-14T15:49:30.801Z",
+      "mood_value": 4,
+      "stress_value": 4,
+      "energy_value": 3,
+      "sleep_value": 3,
+      "tags": [],
+      "timezone": "Asia/Calcutta",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 25,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      },
+      "encrypted_note": null
+    },
+    {
+      "checkin_id": "7ee2a61d-b39a-4907-86ae-d0642c1b0d8d",
+      "user_id": "2d6fed48-fc13-47c7-a609-b7f13becb7d9",
+      "created_at": "2026-12-14T15:49:35.008Z",
+      "mood_value": 4,
+      "stress_value": 4,
+      "energy_value": 3,
+      "sleep_value": 2,
+      "tags": [],
+      "timezone": "Asia/Calcutta",
+      "percentage_result": {
+        "overall_wellbeing_pct": 44,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 25,
+          "energy_pct": 50,
+          "sleep_pct": 25
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      },
+      "encrypted_note": null
+    }
+  ],
+  "journal": [],
+  "chatSessions": [
+    {
+      "session_id": "4f29e61c-a408-4173-ac1c-c824ba927d85",
+      "user_id": "a3c06d6e-1adf-4733-ae3f-95b8a9f317a8",
+      "created_at": "2026-12-14T15:52:05.930Z",
+      "expires_at": "2026-12-15T15:52:05.930Z",
+      "turns": [
+        {
+          "turn_id": "5c6198a6-6fec-4b47-9156-7c548da95254",
+          "role": "user",
+          "encrypted_content": "GFDTH1xQlT85f7vE.Dk59Bagb85H5Vuujj5vRLg==.GgU=",
+          "created_at": "2026-12-14T15:52:05.945Z",
+          "action_chips": [],
+          "safety_escalated": false
+        },
+        {
+          "turn_id": "70fc044a-682d-473d-b33b-dd9819bdd198",
+          "role": "assistant",
+          "encrypted_content": "+AeJLBK07R+cxLtT.16jv4S+9v4OEg/cBBuZtnQ==.sPleJF8Zpm2j0x16qAFIzj9wKVFAeutlVEqB+NFbbccSW/ToTsvwnUCo3u171nZ5SbR8ocuK2uWo5hydtw43phsfj3BssfLnFMVwdF2IZYeYA2DBPlFd8Q1ogsHwidcAJLiM7S81J6FryzB98IC66VHHEgHszTtKptmAHNwRZc1vYlgt532lCq+Rtv/oGAMcIm3s+VXUXD5OTEZq42o3b7M=",
+          "created_at": "2026-12-14T15:52:05.945Z",
+          "action_chips": [
+            {
+              "id": "chip_timer_box_breathing_3m",
+              "label": "3-min Box Breathing",
+              "kind": "timer",
+              "target_id": "timer_box_breathing_3m",
+              "timer_mode": "breathing"
+            },
+            {
+              "id": "chip_rem_hydration_shoulder_reset",
+              "label": "Cool Water & Shoulder Drop",
+              "kind": "remedy",
+              "target_id": "rem_hydration_shoulder_reset"
+            },
+            {
+              "id": "chip_timer_mindful_pause_1m",
+              "label": "1-min Mindful Pause",
+              "kind": "timer",
+              "target_id": "timer_mindful_pause_1m",
+              "timer_mode": "grounding"
+            }
+          ],
+          "safety_escalated": false
+        }
+      ]
+    },
+    {
+      "session_id": "0bae0850-4f52-47d4-86b4-a876f1753082",
+      "user_id": "5a97ded4-adeb-4d7f-a566-8a5d88faee96",
+      "created_at": "2026-12-14T16:40:20.834Z",
+      "expires_at": "2026-12-15T16:40:20.834Z",
+      "turns": [
+        {
+          "turn_id": "b929fbfe-c331-43b0-86d9-7d0d9bc62032",
+          "role": "user",
+          "encrypted_content": "F6DQXHcRxDPyU1wE.Z5Obgms3+V5u3du0L/D6Yg==.nM4=",
+          "created_at": "2026-12-14T16:40:30.881Z",
+          "action_chips": [],
+          "safety_escalated": false
+        },
+        {
+          "turn_id": "55af1e03-502d-4dd0-8523-36f44421addf",
+          "role": "assistant",
+          "encrypted_content": "6rFHyK6f39TuPDAR.WN6NjW0tqHlwdDQC+vWbLQ==.Ph9jwdLKEVhmujtNLLrtd9b+I8wn8kcbF1DGNeD2IxKkpLYJ907nzxabU4dq+JIwUHsPCXWNmWh8fe8b+YSK0Nftj94aDiQrr9B7CklgYm3Ut6zXX35W7fue0vFzh8AyutJ5F9j05GgUSHc3F5MzgcFd2ipYFclaR+Qx6yTLmQwcz1MXks40ufFNeOchxPo47zSIQoydiCoK+Tc80cYgkUnvjo+ps9lh5nSkPCTVOiQlYRoCFOQXQZv5xOFCtby1YiFVwk47q5kGKja3sUkJ5xu5mUDqDSkzuSTOFsTckosLMy31iBVzta1XDX3ZB8pnguIWUSxSRcZUeA==",
+          "created_at": "2026-12-14T16:40:30.881Z",
+          "action_chips": [
+            {
+              "id": "chip_timer_box_breathing_3m",
+              "label": "3-min Box Breathing",
+              "kind": "timer",
+              "target_id": "timer_box_breathing_3m",
+              "timer_mode": "breathing"
+            },
+            {
+              "id": "chip_rem_hydration_shoulder_reset",
+              "label": "Cool Water & Shoulder Drop",
+              "kind": "remedy",
+              "target_id": "rem_hydration_shoulder_reset"
+            },
+            {
+              "id": "chip_timer_mindful_pause_1m",
+              "label": "1-min Mindful Pause",
+              "kind": "timer",
+              "target_id": "timer_mindful_pause_1m",
+              "timer_mode": "grounding"
+            }
+          ],
+          "safety_escalated": false
+        },
+        {
+          "turn_id": "f9ab54c8-c453-4998-9dea-51b97085b8b7",
+          "role": "user",
+          "encrypted_content": "My5kpVLWOnoEU5s/.3/viDNgaGKIe0O875ntijw==.3SN9PtckeUis6vjazM2Jywg0EZ9Yoz8=",
+          "created_at": "2026-12-14T16:41:51.457Z",
+          "action_chips": [],
+          "safety_escalated": false
+        },
+        {
+          "turn_id": "6ce1bbc7-e5b7-44fb-84a1-cc3c39c36ccf",
+          "role": "assistant",
+          "encrypted_content": "4iSUPOCR7UGBFmxs.4KXKPfFb4cRzpk9taXXF4g==.hmbsw90JMQkKNwqSNJe05AbjfJ+iJMQkC+OB3qj9pF9rAYQMH4HcEDSiR9ZB0/+I5nkcGKdQyctMxvdoeTQ/I2ikq9W5mdFaRhR4lwQFrWHygafT6dFtLf2BA1F+nPC9bCphZl1is0Zpo1RljwfQHTmoW9nPAZ59IP+vIBLWS5ApdSC17CAS6PltkoOSuNUQcTxFyS70uZj5G0JOvaXuRXE7IZvETfA6OPWdCRbU36TJSGJjlVCIYp6H5+vLka8TMmnNbPo3nEmTuZbKHNyHBGkXlGA2dDXKuDrIAi/2Wyb7F8MT63DeN4RY53jFLKialG+W28lMags1pmz0t4GGD81iBhcv2hFirfOHffL6gNP4dSAJDtdwsW/7V4S3iSSzl5hKSRvXUj3CbGfn3MWUhgflLU+QvHfrXuLhtWfjBLlTwI8BjDLTZQ==",
+          "created_at": "2026-12-14T16:41:51.457Z",
+          "action_chips": [
+            {
+              "id": "chip_timer_478_calm_3m",
+              "label": "4-7-8 Calm Breath (3 min)",
+              "kind": "timer",
+              "target_id": "timer_478_calm_3m",
+              "timer_mode": "breathing"
+            },
+            {
+              "id": "chip_rem_evening_winddown",
+              "label": "Warm Wind-Down Routine",
+              "kind": "remedy",
+              "target_id": "rem_evening_winddown"
+            },
+            {
+              "id": "chip_timer_box_breathing_3m",
+              "label": "3-min Box Breathing",
+              "kind": "timer",
+              "target_id": "timer_box_breathing_3m",
+              "timer_mode": "breathing"
+            }
+          ],
+          "safety_escalated": false
+        }
+      ]
+    }
+  ],
+  "timerLogs": [],
+  "feedback": [],
+  "safetyEvents": [],
+  "auditLogs": [
+    {
+      "audit_id": "aud_init_001",
+      "actor_id": "dr_kavita_clin_01",
+      "action": "CLINICAL_SIGN_OFF_BASELINE",
+      "target_id": "catalogue_v1.2",
+      "details": "Initial v1.2 clinician-reviewed remedies, exercise timer presets, and India helplines published.",
+      "created_at": "2026-12-01T00:00:00Z"
+    },
+    {
+      "audit_id": "aud_850666e3",
+      "actor_id": "6b38d7a8-dce4-4797-afab-1a33e27c09de",
+      "action": "HELPLINE_VERIFIED",
+      "target_id": "in_erss_112",
+      "details": "Verified official helpline numbers (112) against source portal.",
+      "created_at": "2026-12-14T15:28:20.763Z"
+    },
+    {
+      "audit_id": "aud_730ccda1",
+      "actor_id": "6b38d7a8-dce4-4797-afab-1a33e27c09de",
+      "action": "HELPLINE_VERIFIED",
+      "target_id": "in_erss_112",
+      "details": "Verified official helpline numbers (112) against source portal.",
+      "created_at": "2026-12-14T15:28:22.445Z"
+    }
+  ],
+  "deletionReceipts": [
+    {
+      "job_id": "0c283194-162c-4b6e-b90e-e88c775030ab",
+      "anonymised_user_hash": "0c49e9891b0b89db",
+      "requested_at": "2026-12-14T15:10:01.398Z",
+      "live_purged_at": "2026-12-14T15:10:01.398Z",
+      "backup_expiry_at": "2027-01-13T15:10:01.398Z",
+      "status": "live_purged"
+    },
+    {
+      "job_id": "f1944910-79fe-46fb-a852-f0b638741509",
+      "anonymised_user_hash": "4a47c9c8c1d59845",
+      "requested_at": "2026-12-14T15:31:50.765Z",
+      "live_purged_at": "2026-12-14T15:31:50.765Z",
+      "backup_expiry_at": "2027-01-13T15:31:50.765Z",
+      "status": "live_purged"
+    },
+    {
+      "job_id": "97e67218-4d15-4e7f-bde6-79b98dc588b5",
+      "anonymised_user_hash": "a20cbebe5a2acec6",
+      "requested_at": "2026-12-14T15:51:01.775Z",
+      "live_purged_at": "2026-12-14T15:51:01.775Z",
+      "backup_expiry_at": "2027-01-13T15:51:01.775Z",
+      "status": "live_purged"
+    },
+    {
+      "job_id": "0f0972a0-2d11-43d0-9ffd-4002ca29731b",
+      "anonymised_user_hash": "95e02ce56de1f15e",
+      "requested_at": "2026-12-14T15:57:54.094Z",
+      "live_purged_at": "2026-12-14T15:57:54.094Z",
+      "backup_expiry_at": "2027-01-13T15:57:54.094Z",
+      "status": "live_purged"
+    },
+    {
+      "job_id": "ce44b309-51f8-4754-acea-1f420f148f1e",
+      "anonymised_user_hash": "2ef250f2b644cd64",
+      "requested_at": "2026-12-14T16:04:06.866Z",
+      "live_purged_at": "2026-12-14T16:04:06.866Z",
+      "backup_expiry_at": "2027-01-13T16:04:06.866Z",
+      "status": "live_purged"
+    },
+    {
+      "job_id": "b7470d60-542e-4b7e-8f37-cb4c82f2af2a",
+      "anonymised_user_hash": "e091e94cf624a5d0",
+      "requested_at": "2026-12-14T16:08:14.550Z",
+      "live_purged_at": "2026-12-14T16:08:14.550Z",
+      "backup_expiry_at": "2027-01-13T16:08:14.550Z",
+      "status": "live_purged"
+    }
+  ],
+  "resources": [
+    {
+      "content_id": "rem_hydration_shoulder_reset",
+      "type": "basic_remedy",
+      "title": "Cool Water Sip & 60-Second Shoulder Drop",
+      "category": "stress_relief",
+      "language": "en",
+      "summary": "A zero-cost physical reset combining slow hydration, jaw/shoulder release, and a brief visual break.",
+      "steps": [
+        "Drink one full glass of cool or room-temperature water slowly.",
+        "Unclench your jaw, drop your shoulders away from your ears, and roll them back 5 times.",
+        "Look away from screens at a distant object for 20 seconds."
+      ],
+      "duration_minutes": 2,
+      "effort": "very_low",
+      "caution_note": "Move gently within a comfortable range; skip shoulder rolls if you have shoulder pain.",
+      "mobility_alternative": "Focus only on unclenching your jaw and resting your hands in your lap.",
+      "non_food_alternative": "Splash cool water on your wrists or face instead of drinking if fasting.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "stress",
+        "study",
+        "workload",
+        "screen_fatigue"
+      ]
+    },
+    {
+      "content_id": "rem_202020_eye_neck",
+      "type": "basic_remedy",
+      "title": "20-20-20 Eye Break & Gentle Neck Release",
+      "category": "screen_fatigue",
+      "language": "en",
+      "summary": "Reduces screen-related visual strain and upper-back stiffness during long study or work blocks.",
+      "steps": [
+        "Every 20 minutes, look at something at least 20 feet away for 20 seconds.",
+        "Blink slowly 5 times to refresh dry eyes.",
+        "Gently tilt your right ear toward your right shoulder for 15 seconds, then switch sides."
+      ],
+      "duration_minutes": 2,
+      "effort": "very_low",
+      "caution_note": "Never force your neck; keep chin level and stop if you feel any tingling or dizziness.",
+      "mobility_alternative": "Keep your head neutral and simply rest your palms gently over closed eyes for 20 seconds.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "screen_fatigue",
+        "study",
+        "workload",
+        "fatigue"
+      ]
+    },
+    {
+      "content_id": "rem_daylight_hydration",
+      "type": "basic_remedy",
+      "title": "Morning Sunlight & Daylight Refresh",
+      "category": "energy_sleep",
+      "language": "en",
+      "summary": "Brief natural daylight exposure and hydration to support daytime alertness and circadian rhythm.",
+      "steps": [
+        "Step near an open window, balcony, or outdoors for 5 minutes of natural daylight (without staring at the sun).",
+        "Drink a glass of water to rehydrate after sleep or long indoor focus.",
+        "Take 3 slow, unhurried breaths noticing the outdoor air or light."
+      ],
+      "duration_minutes": 5,
+      "effort": "low",
+      "caution_note": "Avoid direct sun glare; use shaded outdoor or window light.",
+      "mobility_alternative": "Sit beside a bright window with curtains open for 5 minutes.",
+      "non_food_alternative": "If fasting, focus on the 5 minutes of natural daylight and 3 slow breaths.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "low_energy",
+        "sleep",
+        "fatigue",
+        "mood"
+      ]
+    },
+    {
+      "content_id": "rem_evening_winddown",
+      "type": "basic_remedy",
+      "title": "Warm Wind-Down & Screen Dimming Routine",
+      "category": "sleep_support",
+      "language": "en",
+      "summary": "Simple non-pharmacological evening habits to signal rest before bedtime.",
+      "steps": [
+        "Dim bright overhead lights and enable night-light / warm screen mode 30 minutes before sleep.",
+        "Wash your face or hands with warm water to release evening tension.",
+        "Write down one small task for tomorrow on paper so your mind does not have to hold it overnight."
+      ],
+      "duration_minutes": 8,
+      "effort": "very_low",
+      "caution_note": "Keep the room comfortably cool and quiet.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "sleep",
+        "restless",
+        "workload",
+        "uncertainty"
+      ]
+    },
+    {
+      "content_id": "rem_posture_jaw_reset",
+      "type": "basic_remedy",
+      "title": "Posture Reset & Warm Water Hand Wash",
+      "category": "grounding",
+      "language": "en",
+      "summary": "A quick sensory break using temperature and posture awareness to settle restless tension.",
+      "steps": [
+        "Place both feet flat on the floor and notice the support of the chair beneath you.",
+        "Wash your hands slowly under warm or cool water, paying attention to the sensation.",
+        "Let your tongue rest gently away from the roof of your mouth to soften your jaw."
+      ],
+      "duration_minutes": 2,
+      "effort": "very_low",
+      "caution_note": "Ensure water temperature is comfortable, never hot.",
+      "mobility_alternative": "Notice the contact of your back or elbows against your seat or bed.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "stress",
+        "mood",
+        "social",
+        "family"
+      ]
+    },
+    {
+      "content_id": "rem_caffeine_cutoff",
+      "type": "basic_remedy",
+      "title": "Afternoon Caffeine Cut-Off & Herbal-Free Hydration Swap",
+      "category": "sleep_support",
+      "language": "en",
+      "summary": "Replacing late-day tea or coffee with plain or warm water to protect evening rest.",
+      "steps": [
+        "Switch from caffeinated tea or coffee to plain room-temperature or warm water after 3:00 PM.",
+        "Take a 2-minute stretch break away from your desk instead of a late caffeine boost.",
+        "Notice how your energy feels 20 minutes after hydrating."
+      ],
+      "duration_minutes": 3,
+      "effort": "very_low",
+      "caution_note": "Purely a hydration habit; consult a clinician for any medical dietary questions.",
+      "non_food_alternative": "Take a 2-minute fresh air or stretching break instead of a beverage.",
+      "author": "MindWell Editorial Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "sleep",
+        "low_energy",
+        "study"
+      ]
+    },
+    {
+      "content_id": "guide_understanding_balance_pct",
+      "type": "article",
+      "title": "Understanding Your Wellbeing Balance Percentage",
+      "category": "education",
+      "language": "en",
+      "summary": "How MindWell calculates your self-reported percentage snapshot and why it is never a clinical score.",
+      "steps": [
+        "Each 1–5 rating is mapped to a 0–100% comfort scale.",
+        "Stress is inverted so higher percentages always reflect greater self-reported ease.",
+        "Skipped dimensions are excluded rather than penalised."
+      ],
+      "body": "Your Wellbeing Balance Percentage is a transparent arithmetic mirror of the four optional ratings you choose to share during a check-in: Mood, Calm (inverted Stress), Energy, and Sleep Quality. A lower percentage simply reflects a heavier day—never a diagnosis, disorder, or medical grade. You can hide numeric percentages anytime in Settings.",
+      "duration_minutes": 3,
+      "effort": "very_low",
+      "author": "Dr. Kavita (Clinical Reviewer)",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "education"
+      ]
+    },
+    {
+      "content_id": "guide_preparing_for_helpline_call",
+      "type": "guide",
+      "title": "What Happens When You Call Tele-MANAS (14416)",
+      "category": "help_seeking",
+      "language": "en",
+      "summary": "A calm overview of India’s free 24/7 government tele-mental-health helpline so first-time callers know what to expect.",
+      "steps": [
+        "Dial 14416 or 1-800-891-4416 from any phone in India.",
+        "Select your preferred language from the IVR menu.",
+        "Speak with a trained counsellor at your own pace—you decide what to share."
+      ],
+      "body": "Tele-MANAS is a 24/7 free, confidential service operated by the Ministry of Health and Family Welfare (MoHFW), Government of India. Calls are answered by trained counsellors who listen without judgement and can guide you to appropriate support if needed. MindWell does not operate this service or listen to your call.",
+      "duration_minutes": 2,
+      "effort": "very_low",
+      "author": "MindWell Safety Team",
+      "reviewer_id": "dr_kavita_clin_01",
+      "version": "1.2.0",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published",
+      "trigger_tags": [
+        "help_seeking",
+        "uncertainty"
+      ]
+    }
+  ],
+  "timerPresets": [
+    {
+      "preset_id": "timer_box_breathing_3m",
+      "mode": "breathing",
+      "title": "Box Breathing Timer (4-4-4-4 Cadence)",
+      "subtitle": "Steady equal-count breathing to settle acute tension.",
+      "default_duration_sec": 180,
+      "phases": [
+        {
+          "label": "Inhale gently",
+          "seconds": 4,
+          "instruction": "Breathe in slowly through your nose."
+        },
+        {
+          "label": "Hold softly",
+          "seconds": 4,
+          "instruction": "Keep your shoulders relaxed."
+        },
+        {
+          "label": "Exhale slowly",
+          "seconds": 4,
+          "instruction": "Release air smoothly through nose or mouth."
+        },
+        {
+          "label": "Rest",
+          "seconds": 4,
+          "instruction": "Pause comfortably before the next breath."
+        }
+      ],
+      "caution_note": "Skip breath-holds and breathe naturally if you feel lightheaded.",
+      "mobility_alternative": "Perform seated or lying down; shorten holds to 2 seconds if needed.",
+      "effort": "low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_478_calm_3m",
+      "mode": "breathing",
+      "title": "4-7-8 Calm Breath Timer",
+      "subtitle": "Longer exhale cadence for evening wind-down or restlessness.",
+      "default_duration_sec": 180,
+      "phases": [
+        {
+          "label": "Inhale quietly",
+          "seconds": 4,
+          "instruction": "Breathe in softly through your nose."
+        },
+        {
+          "label": "Hold gently",
+          "seconds": 7,
+          "instruction": "Soften your jaw and brow."
+        },
+        {
+          "label": "Exhale unhurried",
+          "seconds": 8,
+          "instruction": "Let out a long, steady breath."
+        }
+      ],
+      "caution_note": "If a 7-second hold feels strained, switch to Coherent 5-5 Breathing.",
+      "mobility_alternative": "Fully seated or reclined.",
+      "effort": "low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_coherent_55_3m",
+      "mode": "breathing",
+      "title": "Coherent 5-5 Breathing (No Hold)",
+      "subtitle": "Smooth, hold-free breathing rhythm for gentle steadiness.",
+      "default_duration_sec": 180,
+      "phases": [
+        {
+          "label": "Inhale smoothly",
+          "seconds": 5,
+          "instruction": "Let your belly expand gently."
+        },
+        {
+          "label": "Exhale smoothly",
+          "seconds": 5,
+          "instruction": "Release tension from your shoulders."
+        }
+      ],
+      "caution_note": "No breath-holds required. Stop anytime if uncomfortable.",
+      "effort": "very_low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_desk_yoga_3m",
+      "mode": "yoga",
+      "title": "3-Minute Desk Neck & Shoulder Flow",
+      "subtitle": "Quick seated release for study or workday stiffness.",
+      "default_duration_sec": 180,
+      "phases": [
+        {
+          "label": "Seated Shoulder Rolls",
+          "seconds": 60,
+          "instruction": "Roll shoulders forward and back slowly."
+        },
+        {
+          "label": "Gentle Neck Side Tilts",
+          "seconds": 60,
+          "instruction": "Tilt ear gently toward each shoulder without pulling."
+        },
+        {
+          "label": "Seated Chest Open & Breath",
+          "seconds": 60,
+          "instruction": "Rest hands behind chair or on hips and breathe evenly."
+        }
+      ],
+      "caution_note": "Move only within a pain-free, comfortable range.",
+      "mobility_alternative": "All poses are seated; skip neck tilts if you experience neck discomfort.",
+      "effort": "low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_desk_yoga_5m",
+      "mode": "yoga",
+      "title": "5-Minute Gentle Desk & Neck Yoga Timer",
+      "subtitle": "Gentle movement to refresh low physical energy between blocks.",
+      "default_duration_sec": 300,
+      "phases": [
+        {
+          "label": "Seated Neck Tilts",
+          "seconds": 90,
+          "instruction": "Slowly alternate left and right with relaxed shoulders."
+        },
+        {
+          "label": "Seated Cat-Cow Spine Stretch",
+          "seconds": 120,
+          "instruction": "Arch and round your back gently with your breath."
+        },
+        {
+          "label": "Overhead Reach & Side Bend",
+          "seconds": 90,
+          "instruction": "Reach one arm up and lean softly to the opposite side."
+        }
+      ],
+      "caution_note": "Move slowly within a comfortable range of motion; stay seated throughout.",
+      "mobility_alternative": "Keep arms below shoulder height if overhead reaching feels strained.",
+      "effort": "low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_evening_unwind_10m",
+      "mode": "yoga",
+      "title": "10-Minute Evening Unwind Flow",
+      "subtitle": "Slow restorative stretches before sleep.",
+      "default_duration_sec": 600,
+      "phases": [
+        {
+          "label": "Seated Forward Fold",
+          "seconds": 180,
+          "instruction": "Hinge gently forward over bent knees; let head relax."
+        },
+        {
+          "label": "Gentle Seated Twist",
+          "seconds": 180,
+          "instruction": "Turn softly left and right, breathing steadily."
+        },
+        {
+          "label": "Supported Rest & Slow Exhale",
+          "seconds": 240,
+          "instruction": "Sit or lie comfortably and let your body settle."
+        }
+      ],
+      "caution_note": "Avoid deep twists or folds if you have back discomfort; rest comfortably instead.",
+      "effort": "low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_grounding_54321_3m",
+      "mode": "grounding",
+      "title": "5-4-3-2-1 Sensory Grounding Timer",
+      "subtitle": "Reconnect with your immediate surroundings at an unhurried pace.",
+      "default_duration_sec": 180,
+      "phases": [
+        {
+          "label": "5 Things You Can See",
+          "seconds": 45,
+          "instruction": "Notice 5 neutral details around the room."
+        },
+        {
+          "label": "4 Things You Can Feel",
+          "seconds": 45,
+          "instruction": "Notice feet on the floor, fabric, or chair support."
+        },
+        {
+          "label": "3 Things You Can Hear",
+          "seconds": 40,
+          "instruction": "Listen to distant or nearby everyday sounds."
+        },
+        {
+          "label": "2 Things You Can Smell & 1 Taste",
+          "seconds": 50,
+          "instruction": "Notice air temperature or take a slow sip of water."
+        }
+      ],
+      "caution_note": "Skip any sense that feels overwhelming; keep eyes open or softly focused.",
+      "effort": "very_low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    },
+    {
+      "preset_id": "timer_mindful_pause_1m",
+      "mode": "grounding",
+      "title": "1-Minute Mindful Pause",
+      "subtitle": "Sixty quiet seconds to step back between tasks.",
+      "default_duration_sec": 60,
+      "phases": [
+        {
+          "label": "Settle & Notice",
+          "seconds": 30,
+          "instruction": "Rest your hands and notice your natural breath."
+        },
+        {
+          "label": "Soften & Return",
+          "seconds": 30,
+          "instruction": "Drop your shoulders and choose one small next step."
+        }
+      ],
+      "caution_note": "No special posture needed; pause or stop anytime.",
+      "effort": "very_low",
+      "language": "en",
+      "reviewer_id": "dr_kavita_clin_01",
+      "reviewed_at": "2026-12-01",
+      "review_due_at": "2027-06-01T00:00:00Z",
+      "status": "published"
+    }
+  ],
+  "helplines": [
+    {
+      "helpline_id": "in_tele_manas",
+      "country_code": "IN",
+      "service_name": "Tele-MANAS (Ministry of Health & Family Welfare, Govt. of India)",
+      "numbers": [
+        "14416",
+        "1-800-891-4416"
+      ],
+      "hours": "24/7 Free & Confidential",
+      "purpose": "National tele-mental-health support connecting callers across India with trained counsellors in multiple Indian languages.",
+      "audience_scope": "Adults and general public across India. Tapping opens your device dialler; MindWell does not connect or monitor the call.",
+      "source_url": "https://telemanas.mohfw.gov.in/",
+      "verified_at": "2026-12-01T00:00:00Z",
+      "is_stale": false
+    },
+    {
+      "helpline_id": "in_erss_112",
+      "country_code": "IN",
+      "service_name": "Emergency Response Support System (ERSS)",
+      "numbers": [
+        "112"
+      ],
+      "hours": "24/7 National Emergency",
+      "purpose": "Integrated national emergency response for immediate physical danger, medical emergencies, or urgent safety threats.",
+      "audience_scope": "Anyone in India facing immediate physical danger or medical emergency.",
+      "source_url": "https://www.india.gov.in/directory/helpline",
+      "verified_at": "2026-12-14T15:28:22.445Z",
+      "is_stale": false
+    },
+    {
+      "helpline_id": "in_child_helpline_1098",
+      "country_code": "IN",
+      "service_name": "Child Helpline (Ministry of Women & Child Development, Govt. of India)",
+      "numbers": [
+        "1098"
+      ],
+      "hours": "24/7 Public Safeguarding Line",
+      "purpose": "Public safeguarding contact for children under 18 needing care or protection, or adults calling on behalf of a minor.",
+      "audience_scope": "Public information only for under-18 visitors or adults assisting a minor. MindWell is strictly 18+ and does not operate this service.",
+      "source_url": "https://www.wcd.gov.in/public/offerings/child-helpline-1098",
+      "verified_at": "2026-12-01T00:00:00Z",
+      "is_stale": false
+    }
+  ],
+  "idempotencyCache": {
+    "48b9fd3f-903b-45fc-9631-78e3568ee22d:f72143ba-639d-4213-8bad-c3dfdcd473a9": {
+      "checkin_id": "c76b5437-8fef-4e1c-b5c4-b3af3289ba01",
+      "saved_at": "2026-12-14T14:54:49.037Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "3495472d-b7d6-412b-95fd-b1f5e2d04654:b17f7d4e-6478-4eee-a90b-43be83ebf3da": {
+      "checkin_id": "54342375-c728-42e3-bfa0-3d995eeeb9a6",
+      "saved_at": "2026-12-14T15:06:08.599Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 56,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 25,
+          "calm_pct": 50,
+          "energy_pct": 75,
+          "sleep_pct": 75
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "3495472d-b7d6-412b-95fd-b1f5e2d04654:a15713ef-0068-4ce3-8279-fad10167bf9b": {
+      "checkin_id": "d3688205-80a4-4856-b1d1-681ad2db802e",
+      "saved_at": "2026-12-14T15:06:20.176Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 56,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 25,
+          "calm_pct": 50,
+          "energy_pct": 75,
+          "sleep_pct": 75
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "3495472d-b7d6-412b-95fd-b1f5e2d04654:86519814-5a9c-4dc3-a682-f5d1f44b2fcc": {
+      "checkin_id": "d6c57e11-5725-4d0e-905c-a01abf127370",
+      "saved_at": "2026-12-14T15:06:50.444Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": null,
+          "calm_pct": 0,
+          "energy_pct": null,
+          "sleep_pct": 100
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "3495472d-b7d6-412b-95fd-b1f5e2d04654:d4b21c6e-5130-48e3-89fe-b2aee2c81fb5": {
+      "checkin_id": "e7e8e50e-5323-4db7-9854-0d5d0e89027a",
+      "saved_at": "2026-12-14T15:06:59.031Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 25,
+        "tier_label": "Low Balance / High Strain",
+        "dimensions": {
+          "mood_pct": 0,
+          "calm_pct": 100,
+          "energy_pct": 0,
+          "sleep_pct": 0
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "3495472d-b7d6-412b-95fd-b1f5e2d04654:c74f3401-0720-4f29-ba84-791b43626e7c": {
+      "checkin_id": "3fb74fc1-6a39-4f00-bdcd-93603fde808f",
+      "saved_at": "2026-12-14T15:07:08.052Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 75,
+        "tier_label": "Steady Balance",
+        "dimensions": {
+          "mood_pct": 100,
+          "calm_pct": 0,
+          "energy_pct": 100,
+          "sleep_pct": 100
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "2d6fed48-fc13-47c7-a609-b7f13becb7d9:b0906098-1c43-4467-b7da-018f20b34e0b": {
+      "checkin_id": "45be3e0f-4d94-48f6-9def-409f3cd39392",
+      "saved_at": "2026-12-14T15:48:43.968Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "2d6fed48-fc13-47c7-a609-b7f13becb7d9:507f0d31-5069-43b0-be66-41015e5bd679": {
+      "checkin_id": "094bcaa1-7564-4f19-b61b-93cb68c1300d",
+      "saved_at": "2026-12-14T15:49:30.801Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 25,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "2d6fed48-fc13-47c7-a609-b7f13becb7d9:d914ac64-4fa7-4373-92b0-c5060322bff2": {
+      "checkin_id": "7ee2a61d-b39a-4907-86ae-d0642c1b0d8d",
+      "saved_at": "2026-12-14T15:49:35.008Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 44,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 25,
+          "energy_pct": 50,
+          "sleep_pct": 25
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:e481d3fe-84a2-4b1f-a5b6-b364f8b1140e": {
+      "checkin_id": "693812c6-e3a5-4a70-8731-e223ac48f19a",
+      "saved_at": "2026-12-14T15:56:38.035Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 25,
+        "tier_label": "Low Balance / High Strain",
+        "dimensions": {
+          "mood_pct": 25,
+          "calm_pct": 25,
+          "energy_pct": 25,
+          "sleep_pct": 25
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:43a83d73-442b-4ddd-b9cf-90b3d329f7d2": {
+      "checkin_id": "61a0c9da-7ff2-4c00-986f-1950e10f723e",
+      "saved_at": "2026-12-14T15:56:38.042Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 38,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 25,
+          "energy_pct": 25,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:2a91b91f-e11f-4f7c-9f54-d72c30f9c357": {
+      "checkin_id": "7c8de08e-f608-4d3d-a693-748d845b3399",
+      "saved_at": "2026-12-14T15:56:38.048Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:cefcc6c0-b94f-4dcb-ba40-a443640df916": {
+      "checkin_id": "094091dd-d5ff-4728-abfb-69a8c7d7794c",
+      "saved_at": "2026-12-14T15:56:38.055Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 75,
+        "tier_label": "Steady Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 75,
+          "energy_pct": 75,
+          "sleep_pct": 75
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:1f975973-2e0d-48d0-93c5-ab9db283e66a": {
+      "checkin_id": "7d1de2cf-c033-4c94-adfb-66a54bf7c0d7",
+      "saved_at": "2026-12-14T15:56:38.061Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 81,
+        "tier_label": "Steady Balance",
+        "dimensions": {
+          "mood_pct": 75,
+          "calm_pct": 75,
+          "energy_pct": 75,
+          "sleep_pct": 100
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:dcf99166-5994-4f9b-b575-57e27d1bc0f7": {
+      "checkin_id": "2b5968f6-9d44-43b4-a776-f180dc648583",
+      "saved_at": "2026-12-14T15:57:26.940Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 50,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 50
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eb32f079-fe24-4704-89a0-db9e1001b367:5ac541d8-fe47-4e2d-80be-229ed4595edd": {
+      "checkin_id": "b2dede9e-075c-4228-bbc6-8f6bd78241fa",
+      "saved_at": "2026-12-14T15:57:32.673Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 38,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 50,
+          "energy_pct": 50,
+          "sleep_pct": 0
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eef5e28a-dd47-4cd8-9c93-d21709dbefde:6b52efd7-9c01-44bc-9f50-0b21520c8aa3": {
+      "checkin_id": "8699d9f5-540e-47dc-a311-24a96623bd36",
+      "saved_at": "2026-12-14T16:06:55.827Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 44,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 0,
+          "calm_pct": 50,
+          "energy_pct": 25,
+          "sleep_pct": 100
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eef5e28a-dd47-4cd8-9c93-d21709dbefde:7d4a6e93-9caf-4722-b0bb-388f4e2e0ecc": {
+      "checkin_id": "185082f0-9809-4ea9-b178-b35dd00ccdc9",
+      "saved_at": "2026-12-14T16:07:09.062Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 38,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 0,
+          "energy_pct": 100,
+          "sleep_pct": 0
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "eef5e28a-dd47-4cd8-9c93-d21709dbefde:87413b2e-a78a-4dd2-8a19-a2962c251fc5": {
+      "checkin_id": "a1fa6e94-128c-482b-b9e3-08668ddf0a0d",
+      "saved_at": "2026-12-14T16:07:09.276Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 38,
+        "tier_label": "Moderate Balance",
+        "dimensions": {
+          "mood_pct": 50,
+          "calm_pct": 0,
+          "energy_pct": 100,
+          "sleep_pct": 0
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    }
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "name": "MindWell — Mental Wellbeing Support",
+  "short_name": "MindWell",
+  "description": "Privacy-first, non-clinical mental wellbeing companion for adults in India.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#FFFFFF",
+  "theme_color": "#087E8B",
+  "icons": []
+}

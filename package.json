@@ -1,0 +1,21 @@
+{
+  "name": "mindwell-monorepo",
+  "version": "1.2.0",
+  "private": true,
+  "description": "MindWell: AI-Based Mental Health Support (PRD v1.2)",
+  "workspaces": [
+    "apps/*",
+    "packages/*"
+  ],
+  "scripts": {
+    "dev": "node scripts/dev.mjs",
+    "dev:api": "npm --workspace=apps/api run dev",
+    "dev:web": "npm --workspace=apps/web run dev",
+    "build": "npm --workspace=packages/contracts run build && npm --workspace=packages/content run build && npm --workspace=packages/domain run build && npm --workspace=packages/providers run build && npm --workspace=apps/api run build && npm --workspace=apps/web run build",
+    "test": "npm --workspace=packages/domain test && npm --workspace=apps/api test",
+    "typecheck": "npm --workspace=packages/contracts run typecheck && npm --workspace=packages/content run typecheck && npm --workspace=packages/domain run typecheck && npm --workspace=packages/providers run typecheck && npm --workspace=apps/api run typecheck && npm --workspace=apps/web run typecheck"
+  },
+  "engines": {
+    "node": ">=20.0.0"
+  }
+}

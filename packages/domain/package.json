@@ -1,0 +1,25 @@
+{
+  "name": "@mindwell/domain",
+  "version": "1.2.0",
+  "type": "module",
+  "main": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "default": "./dist/index.js"
+    }
+  },
+  "scripts": {
+    "build": "tsc",
+    "typecheck": "tsc --noEmit",
+    "test": "tsc && node --test dist/**/*.test.js"
+  },
+  "dependencies": {
+    "@mindwell/contracts": "*",
+    "@mindwell/content": "*"
+  },
+  "devDependencies": {
+    "typescript": "^5.8.2"
+  }
+}
