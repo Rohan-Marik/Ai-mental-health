@@ -12,6 +12,7 @@ import {
   type ApiErrorEnvelope,
   type CheckinRecord,
   type ConsentRecord,
+  type HelplineRecord,
   type JournalEntry,
   type UserProfile,
 } from '@mindwell/contracts';
@@ -80,9 +81,12 @@ export function createApp(options?: { persistToDisk?: boolean }) {
   const pendingOtps = new Map<string, { code: string; expiresAt: number }>();
 
   app.use(helmet());
+  const allowedOrigins = process.env.WEB_ORIGIN
+    ? [process.env.WEB_ORIGIN]
+    : ['http://localhost:3000', 'http://127.0.0.1:3000'];
   app.use(
     cors({
-      origin: process.env.WEB_ORIGIN || 'http://localhost:3000',
+      origin: allowedOrigins,
       credentials: true,
     }),
   );
@@ -844,13 +848,45 @@ export function createApp(options?: { persistToDisk?: boolean }) {
     res.json({ items });
   });
 
-  app.get('/api/v1/helplines', (_req, res) => {
-    const thirtyDaysMs = 30 * 24 * 60 * 60 * 1000;
+  const THIRTY_DAYS_MS = 30 * 24 * 60 * 60 * 1000;
+  function withHelplineSlaStatus(helplines: HelplineRecord[]): HelplineRecord[] {
     const now = Date.now();
-    const helplines = store.data.helplines.map((h) => ({
+    return helplines.map((h) => ({
       ...h,
-      is_stale: now - new Date(h.verified_at).getTime() > thirtyDaysMs,
+      is_stale: now - new Date(h.verified_at).getTime() > THIRTY_DAYS_MS,
     }));
+  }
+
+  function buildCmsOverviewPayload() {
+    const helplines = withHelplineSlaStatus(store.data.helplines);
+    const resources = store.data.resources;
+    const timer_presets = store.data.timerPresets;
+    const audit_logs = store.data.auditLogs.slice(-50).reverse();
+    return {
+      resources,
+      timer_presets,
+      helplines,
+      audit_logs,
+      safety_events_count: store.data.safetyEvents.length,
+      governance_summary: {
+        total_resources: resources.length,
+        published_resources: resources.filter((r) => r.status === 'published').length,
+        in_review_resources: resources.filter((r) => r.status === 'in_review').length,
+        draft_or_expired_resources: resources.filter(
+          (r) => r.status === 'draft' || r.status === 'expired',
+        ).length,
+        total_timers: timer_presets.length,
+        published_timers: timer_presets.filter((t) => t.status === 'published').length,
+        stale_helplines_count: helplines.filter((h) => h.is_stale).length,
+        verification_sla_days: 30,
+        policy_version: 'v1.2-2026-12-14',
+        last_updated_at: audit_logs[0]?.created_at ?? new Date().toISOString(),
+      },
+    };
+  }
+
+  app.get('/api/v1/helplines', (_req, res) => {
+    const helplines = withHelplineSlaStatus(store.data.helplines);
     res.json({ country: 'IN', helplines });
   });
 
@@ -1069,14 +1105,44 @@ export function createApp(options?: { persistToDisk?: boolean }) {
   // Admin CMS & Clinical Governance (FR-14)
   // -------------------------------------------------------------------------
 
+  // Public read-only Clinical CMS transparency overview (zero user PII)
+  app.get('/api/v1/cms/overview', (_req, res) => {
+    res.setHeader('Cache-Control', 'no-store');
+    res.json(buildCmsOverviewPayload());
+  });
+
   app.get('/api/v1/admin/overview', requireAuth, requireAdminOrReviewer, (_req, res) => {
-    res.json({
-      resources: store.data.resources,
-      timer_presets: store.data.timerPresets,
-      helplines: store.data.helplines,
-      audit_logs: store.data.auditLogs.slice(-50).reverse(),
-      safety_events_count: store.data.safetyEvents.length,
+    res.setHeader('Cache-Control', 'no-store');
+    res.json(buildCmsOverviewPayload());
+  });
+
+  app.post('/api/v1/admin/timers/:id/review', requireAuth, requireAdminOrReviewer, (req, res) => {
+    const areq = req as AuthedRequest;
+    const preset = store.data.timerPresets.find((t) => t.preset_id === req.params.id);
+    if (!preset) {
+      sendError(res, 404, 'NOT_FOUND', 'Timer preset not found.', areq.requestId);
+      return;
+    }
+    const statusSchema = z.enum(['draft', 'in_review', 'published', 'expired']);
+    const nextStatus = statusSchema.safeParse(req.body?.status);
+    if (!nextStatus.success) {
+      sendError(res, 400, 'VALIDATION_ERROR', 'Invalid status.', areq.requestId);
+      return;
+    }
+    const nowIso = new Date().toISOString();
+    preset.status = nextStatus.data;
+    preset.reviewed_at = nowIso.slice(0, 10);
+    preset.reviewer_id = areq.auth!.userId;
+    store.data.auditLogs.push({
+      audit_id: `aud_${crypto.randomUUID().slice(0, 8)}`,
+      actor_id: areq.auth!.userId,
+      action: `TIMER_STATUS_${nextStatus.data.toUpperCase()}`,
+      target_id: preset.preset_id,
+      details: `Clinical reviewer updated timer preset status to ${nextStatus.data}.`,
+      created_at: nowIso,
     });
+    store.save();
+    res.json(preset);
   });
 
   app.post('/api/v1/admin/resources/:id/review', requireAuth, requireAdminOrReviewer, (req, res) => {
