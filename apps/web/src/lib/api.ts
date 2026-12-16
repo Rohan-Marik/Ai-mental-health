@@ -42,7 +42,7 @@ export interface CmsOverviewResponse {
 }
 
 export const API_BASE =
-  process.env.NEXT_PUBLIC_API_URL || 'http://localhost:4000';
+  process.env.NEXT_PUBLIC_API_URL || 'https://ai-mental-health-isca.onrender.com';
 
 const TOKEN_KEY = 'mindwell_session_token';
 

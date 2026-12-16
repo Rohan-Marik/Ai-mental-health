@@ -485,6 +485,67 @@
           "withdrawn_at": null
         }
       ]
+    },
+    "cde1858c-0df5-4fe3-b5ee-a0514feec42d": {
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "age": 24,
+      "gender": "prefer_not_to_say",
+      "created_at": "2026-12-16T15:14:46.190Z",
+      "is_adult_verified": true,
+      "role": "user",
+      "account_status": "active",
+      "preferences": {
+        "locale": "en",
+        "timezone": "Asia/Kolkata",
+        "show_percentages": true,
+        "show_insights": true,
+        "hide_timer_seconds": false,
+        "reduced_motion": false,
+        "reminders_enabled": false,
+        "reminder_time": "20:00",
+        "quiet_hours_start": "22:00",
+        "quiet_hours_end": "07:00",
+        "muted_categories": [],
+        "accessibility_exclusions": []
+      },
+      "consents": [
+        {
+          "consent_id": "10065486-bb66-42ca-9a69-91e015bf055e",
+          "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+          "purpose": "essential_service",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": true,
+          "granted_at": "2026-12-16T15:14:46.190Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "948e72af-ae60-4948-b592-b8c62b913113",
+          "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+          "purpose": "ai_reflection",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T15:14:46.190Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "291d3f94-1e7d-483c-87b4-6d7a3c03b10b",
+          "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+          "purpose": "push_reminders",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T15:14:46.190Z",
+          "withdrawn_at": null
+        },
+        {
+          "consent_id": "426ec751-b903-4a90-bb48-a9ca06e01dfc",
+          "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+          "purpose": "privacy_safe_telemetry",
+          "notice_version": "v1.2-2026-12-14",
+          "granted": false,
+          "granted_at": "2026-12-16T15:14:46.190Z",
+          "withdrawn_at": null
+        }
+      ]
     }
   },
   "emailToUserId": {
@@ -779,6 +840,42 @@
       "granted": false,
       "granted_at": "2026-12-16T14:15:09.837Z",
       "withdrawn_at": null
+    },
+    {
+      "consent_id": "10065486-bb66-42ca-9a69-91e015bf055e",
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "purpose": "essential_service",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": true,
+      "granted_at": "2026-12-16T15:14:46.190Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "948e72af-ae60-4948-b592-b8c62b913113",
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "purpose": "ai_reflection",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T15:14:46.190Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "291d3f94-1e7d-483c-87b4-6d7a3c03b10b",
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "purpose": "push_reminders",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T15:14:46.190Z",
+      "withdrawn_at": null
+    },
+    {
+      "consent_id": "426ec751-b903-4a90-bb48-a9ca06e01dfc",
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "purpose": "privacy_safe_telemetry",
+      "notice_version": "v1.2-2026-12-14",
+      "granted": false,
+      "granted_at": "2026-12-16T15:14:46.190Z",
+      "withdrawn_at": null
     }
   ],
   "checkins": [
@@ -873,6 +970,31 @@
           "calm_pct": 25,
           "energy_pct": 50,
           "sleep_pct": 25
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      },
+      "encrypted_note": null
+    },
+    {
+      "checkin_id": "2b67c846-d7ff-4438-9ad3-c48c63694f7a",
+      "user_id": "cde1858c-0df5-4fe3-b5ee-a0514feec42d",
+      "created_at": "2026-12-16T15:18:33.004Z",
+      "mood_value": 1,
+      "stress_value": 5,
+      "energy_value": 1,
+      "sleep_value": 1,
+      "tags": [
+        "study"
+      ],
+      "timezone": "Asia/Calcutta",
+      "percentage_result": {
+        "overall_wellbeing_pct": 0,
+        "tier_label": "Low Balance / High Strain",
+        "dimensions": {
+          "mood_pct": 0,
+          "calm_pct": 0,
+          "energy_pct": 0,
+          "sleep_pct": 0
         },
         "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
       },
@@ -1914,6 +2036,22 @@
           "mood_pct": 50,
           "calm_pct": 0,
           "energy_pct": 100,
+          "sleep_pct": 0
+        },
+        "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
+      }
+    },
+    "cde1858c-0df5-4fe3-b5ee-a0514feec42d:3f1113a4-55c3-4157-a722-519a398066b4": {
+      "checkin_id": "2b67c846-d7ff-4438-9ad3-c48c63694f7a",
+      "saved_at": "2026-12-16T15:18:33.004Z",
+      "status": "saved",
+      "percentage_result": {
+        "overall_wellbeing_pct": 0,
+        "tier_label": "Low Balance / High Strain",
+        "dimensions": {
+          "mood_pct": 0,
+          "calm_pct": 0,
+          "energy_pct": 0,
           "sleep_pct": 0
         },
         "disclaimer": "Self-reported snapshot only — not a clinical or diagnostic score."
